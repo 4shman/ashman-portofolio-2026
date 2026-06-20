@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #050505; /* Hitam pekat ala video */
+  color: #ffffff;
+  overflow-x: hidden;
+}
